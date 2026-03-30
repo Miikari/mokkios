@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --forest: #0F6E56;
+    --forest-light: #E1F5EE;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    font-family: var(--font-geist-sans), system-ui, sans-serif;
+  }
+
+  input, textarea, select {
+    @apply outline-none;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-xl border border-stone-200 p-5;
+  }
+
+  .btn-primary {
+    @apply bg-forest-600 hover:bg-forest-800 text-white font-medium
+           px-4 py-2 rounded-lg text-sm transition-colors;
+  }
+
+  .btn-secondary {
+    @apply bg-white hover:bg-stone-50 text-stone-700 font-medium
+           px-4 py-2 rounded-lg text-sm border border-stone-200 transition-colors;
+  }
+
+  .input {
+    @apply w-full px-3 py-2 rounded-lg border border-stone-200
+           bg-white text-stone-900 text-sm
+           focus:border-forest-400 focus:ring-1 focus:ring-forest-400
+           transition-colors placeholder:text-stone-400;
+  }
+
+  .badge-open {
+    @apply text-xs px-2.5 py-0.5 rounded-full bg-forest-50 text-forest-600 font-medium;
+  }
+
+  .badge-taken {
+    @apply text-xs px-2.5 py-0.5 rounded-full bg-red-50 text-red-700 font-medium;
+  }
+
+  .badge-urgent {
+    @apply text-xs px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-700 font-medium;
+  }
+}
