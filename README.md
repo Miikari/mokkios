@@ -70,6 +70,8 @@ NEXT_PUBLIC_APP_URL=http://localhost:3000
 In your Supabase dashboard, go to **SQL Editor** and paste the contents of:
 ```
 supabase/migrations/001_initial_schema.sql
+supabase/migrations/002_checklist_templates.sql
+supabase/migrations/003_full_cottage_model.sql
 ```
 
 Click **Run**. This creates all tables, indexes, and Row Level Security policies.
